@@ -323,11 +323,3 @@ http://localhost:8080
 ```
 
 ---
-
-## 📄 License
-
-MIT License © 2025 
-
----
-
-If you like this project, please ⭐ the repository!
